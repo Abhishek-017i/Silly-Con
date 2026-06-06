@@ -1,0 +1,13 @@
+1. In last chart we find sudden rise in sugar level of rural children who do smoking. This may indicate lack of awareness of narcotics in rural area among rural children.
+2. In last chart we also see that married people have a little higher sugar if compared with unmarried people.
+3. Smoking increases the rate of heart disease
+4. There was not a single case of a person to be married who has never worked, this indicates that people are hesitant for marriage without jobs.
+5. In the scatter plot we see that the bubbles start to rise around age 40-50 onwards, clearly indicating that old people are more prone to diabetes
+6. Count plot shows that around 2/3rd of jobs are private, whereas of the remaing jobs half of them are self employed whole other half is in govt job, as per the development required for our country indicates that there's a lot of scope for job generation in govt sector and startups.
+7. Box plot indicates that men are a little more prone to diabetes if compared with women.
+8. Histogram of sugar lvl shows bimodal behaviour, most of the people have normal sugar level, but around 180 again it starts rising.
+   Apart from this we have around 6/11 of total people who have normal sugar lvl(under 100)
+   2/11 of the popluation have diabetes between 100-125 which shows there pre-diabetic condition indicating that in coming times, half a population in country will have sugar which is around 1/3 in present. This is shows there's a dire need to improve our diet.
+9. People whose smoking status is known around half of population has never smoked which is good, still half of population has smoked at least once in their life, this shows the ease of accessibility for such harmful thing.
+10. Marriage histogram shows that most of the population has marriage age between 30 to 60.
+    Another thing to notice is that marriages between 30-40 is almost same as of 70-80
